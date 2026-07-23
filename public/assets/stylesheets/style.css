@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'foodfont';
+    src: url('/assets/fonts/food.otf');
+}
+
+.foodfont{
+    font-family: 'foodfont';
+}

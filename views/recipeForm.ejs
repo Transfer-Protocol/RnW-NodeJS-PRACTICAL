@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Recipe</title>
+    <link rel="stylesheet" href="/assets/stylesheets/bootstrap.min.css">
+</head>
+<body>
+    <%- include('navbar') %>
+
+    <div class="px-5">
+        <form action="/addrecipe/<%-userid%>" method="post">
+            <div class="my-3">
+                <label for="title" class="text-white">Title:</label>
+                <input type="text" id="title" name="title" class="form-control d-block border border-dark" placeholder="Title">
+            </div>
+    
+            <div class="my-3">
+                <label for="desc" class="text-white">Description:</label>
+                <textarea type="text" id="desc" name="description" class="form-control d-block border border-dark" placeholder="Description"></textarea>
+            </div>
+    
+            <div class="my-3">
+                <label for="ing" class="text-white">Ingredients:</label>
+                <textarea type="text" id="ing" name="ingredients" class="form-control d-block border border-dark" placeholder="Ingredients"></textarea>
+            </div>
+    
+            <div class="my-3">
+                <button class="btn btn-danger">Submit Recipe</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

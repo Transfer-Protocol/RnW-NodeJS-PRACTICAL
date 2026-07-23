@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/assets/stylesheets/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/stylesheets/style.css">
+</head>
+<body style="background-color: maroon;">
+    <div class="text-center mt-5">
+        <a href="/" class="text-decoration-none text-white">
+            <p class="foodfont fs-1 text-white">Recipe Sharing</p>
+        </a>
+    </div>
+    <div class="border position-fixed top-50 translate-middle-y border-5 rounded-5 border-danger p-4" style="left: 2%; right: 2%;">
+        <form action="/login" method="post" class="d-block">
+            <div class="my-3">
+                <label for="username" class="text-white">Username:</label>
+                <input type="text" id="username" name="username" class="form-control d-block" placeholder="Username">
+            </div>
+            <div class="my-3">
+                <label for="password" class="text-white">Password:</label>
+                <input type="password" id="password" name="password" class="form-control d-block" placeholder="Password">
+            </div>
+            <div class="my-3">
+                <button class="btn btn-danger">Confirm Login</button>
+            </div>
+            <div>
+                <a href="/register" class="text-white">Register instead</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
